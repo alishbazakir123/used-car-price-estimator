@@ -3,7 +3,7 @@ Name: Alishba Zakir · Roll No: 2024-SE-02 · CS-3105 Machine Learning Lab
 
 Serves the Lab 06 multiple linear regression model (6 popular cars, price in lakh PKR) with FastAPI and a small HTML/CSS/JS form.
 
-**Live URL:** `<paste your deployed URL here>`
+**Live URL:** `<https://used-car-price-estimator-vercel-mtf.vercel.app/>`
 
 ## Structure
 ```
@@ -31,12 +31,7 @@ python -m pytest api/tests -q
 uvicorn api.main:app --reload     # open http://localhost:8000
 ```
 
-## Deploy (Render, free)
-1. Push this folder to a GitHub repo.
-2. render.com -> New -> Web Service -> pick the repo. It reads `render.yaml`/`Dockerfile` (runtime: Docker, free plan).
-3. After the build finishes, open the `https://<name>.onrender.com` URL. Check `/health`.
 
-(Free instances sleep when idle; the first request can take ~30-60 s.)
 
 ## Notes
 - Age = 2020 - Year, exactly as in Lab 6, so the model's reference year is 2020.
